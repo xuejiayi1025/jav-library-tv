@@ -16,7 +16,7 @@ import android.widget.EditText;
 import android.widget.Toast;
 
 public class MainActivity extends Activity {
-    private static final String DEFAULT_URL = "http://192.168.31.89:8899/?tv=1";
+    private static final String DEFAULT_URL = "http://192.168.31.89:8899/";
     private WebView web;
     private SharedPreferences pref;
     private String server;
@@ -62,8 +62,6 @@ public class MainActivity extends Activity {
     private void load(String base) {
         String url = base.trim();
         if (url.isEmpty()) url = DEFAULT_URL;
-        if (!url.contains("?")) url += "?";
-        if (!url.contains("tv=1")) url += (url.endsWith("?") ? "" : "&") + "tv=1";
         server = url;
         pref.edit().putString("server", url).apply();
         web.loadUrl(url);
