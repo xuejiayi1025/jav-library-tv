@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.JavLibraryTV" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#10131b</item>
+        <item name="android:colorAccent">#ffc361</item>
+    </style>
+</resources>
